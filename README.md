@@ -10,7 +10,6 @@ This repository documents my progress as I learn Java programming, Data Structur
 - Learn Data Structures and Algorithms.
 - Solve problems on LeetCode.
 - Improve problem-solving and logical thinking.
-- Build a strong foundation for software engineering.
 
 ## 📚 Topics Covered
 
