@@ -34,7 +34,7 @@ This repository documents my progress as I learn Java programming, Data Structur
 
 ## 🧩 LeetCode Progress
 
-- **27 problems solved and uploaded**
+- **73 problems solved and uploaded**
 - Language: Java
 - Practicing problem-solving and learning new DSA concepts.
 
