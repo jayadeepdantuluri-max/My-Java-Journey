@@ -20,7 +20,7 @@ This repository documents my progress as I learn Java programming, Data Structur
 - [x] Multidimensional Arrays
 
 ### Data Structures & Algorithms
-- [x] Basic Array Problems
+- [x] Arrays
 - [ ] Strings
 - [ ] Searching and Sorting
 - [ ] Recursion
