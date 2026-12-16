@@ -53,6 +53,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [1550-three-consecutive-odds](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1550-three-consecutive-odds) |
 | [1991-find-the-middle-index-in-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1991-find-the-middle-index-in-array) |
+| [2057-smallest-index-with-equal-value](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2057-smallest-index-with-equal-value) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2373-largest-local-values-in-a-matrix) |
 ## Matrix
 |  |
