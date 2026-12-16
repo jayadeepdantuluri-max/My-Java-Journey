@@ -77,5 +77,6 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
+| [2544-alternating-digit-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2652-sum-multiples) |
 <!---LeetCode Topics End-->
