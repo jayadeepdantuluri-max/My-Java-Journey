@@ -78,6 +78,19 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
+| [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
 | [2544-alternating-digit-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2652-sum-multiples) |
+## Hash Table
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
