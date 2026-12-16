@@ -50,6 +50,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
+| [0059-spiral-matrix-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [0941-valid-mountain-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0941-valid-mountain-array) |
 | [1550-three-consecutive-odds](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1550-three-consecutive-odds) |
@@ -60,11 +61,13 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
+| [0059-spiral-matrix-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2373-largest-local-values-in-a-matrix) |
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 ## Prefix Sum
 |  |
