@@ -50,6 +50,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
+| [1991-find-the-middle-index-in-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1991-find-the-middle-index-in-array) |
 ## Matrix
 |  |
 | ------- |
@@ -58,4 +59,8 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
+## Prefix Sum
+|  |
+| ------- |
+| [1991-find-the-middle-index-in-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1991-find-the-middle-index-in-array) |
 <!---LeetCode Topics End-->
