@@ -57,6 +57,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [1550-three-consecutive-odds](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1550-three-consecutive-odds) |
 | [1991-find-the-middle-index-in-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1991-find-the-middle-index-in-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2057-smallest-index-with-equal-value) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2373-largest-local-values-in-a-matrix) |
 ## Matrix
 |  |
@@ -119,6 +120,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
 ## Bit Manipulation
 |  |
@@ -128,6 +130,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Sliding Window
 |  |
 | ------- |
