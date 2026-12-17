@@ -13,7 +13,6 @@ class Solution {
                 ans=papers;
                 end=mid-1;
             }
-            
         }
         return ans;
     }
