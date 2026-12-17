@@ -52,6 +52,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0059-spiral-matrix-ii) |
 | [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
+| [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [0941-valid-mountain-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0941-valid-mountain-array) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
@@ -147,4 +148,8 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
 <!---LeetCode Topics End-->
