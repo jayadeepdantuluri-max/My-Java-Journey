@@ -77,6 +77,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0263-ugly-number) |
@@ -87,6 +88,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0012-integer-to-roman) |
 | [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
@@ -103,6 +105,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0012-integer-to-roman) |
 | [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0438-find-all-anagrams-in-a-string) |
