@@ -88,6 +88,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
 ## Two Pointers
@@ -101,6 +102,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
 ## Queue
@@ -116,4 +118,8 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
