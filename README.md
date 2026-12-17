@@ -51,6 +51,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | ------- |
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0059-spiral-matrix-ii) |
+| [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [0941-valid-mountain-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0941-valid-mountain-array) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
@@ -90,6 +91,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0012-integer-to-roman) |
+| [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
@@ -119,6 +121,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
@@ -129,10 +132,19 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Sliding Window
 |  |
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0438-find-all-anagrams-in-a-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
