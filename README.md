@@ -88,6 +88,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -96,4 +97,16 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
+## String
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
