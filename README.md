@@ -62,6 +62,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [2057-smallest-index-with-equal-value](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2057-smallest-index-with-equal-value) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2373-largest-local-values-in-a-matrix) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Matrix
 |  |
 | ------- |
@@ -100,6 +101,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0438-find-all-anagrams-in-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,6 +133,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -159,4 +162,8 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
+## Greedy
+|  |
+| ------- |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 <!---LeetCode Topics End-->
