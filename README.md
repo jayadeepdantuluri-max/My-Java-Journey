@@ -52,6 +52,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0059-spiral-matrix-ii) |
 | [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [0941-valid-mountain-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0941-valid-mountain-array) |
@@ -76,6 +77,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [1991-find-the-middle-index-in-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1991-find-the-middle-index-in-array) |
 ## Math
 |  |
@@ -142,6 +144,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0438-find-all-anagrams-in-a-string) |
 ## Divide and Conquer
 |  |
@@ -154,5 +157,6 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
 <!---LeetCode Topics End-->
