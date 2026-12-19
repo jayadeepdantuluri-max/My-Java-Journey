@@ -51,6 +51,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | ------- |
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0059-spiral-matrix-ii) |
+| [0136-single-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
@@ -140,6 +141,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0136-single-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
 ## Sorting
 |  |
