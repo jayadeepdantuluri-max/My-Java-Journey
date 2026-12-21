@@ -89,6 +89,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0048-rotate-image](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0263-ugly-number) |
+| [0728-self-dividing-numbers](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0728-self-dividing-numbers) |
 | [2235-add-two-integers](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2235-add-two-integers) |
 | [2525-categorize-box-according-to-criteria](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2525-categorize-box-according-to-criteria) |
 | [2544-alternating-digit-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2544-alternating-digit-sum) |
