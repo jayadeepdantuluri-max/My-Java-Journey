@@ -106,6 +106,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -126,6 +127,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0438-find-all-anagrams-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0709-to-lower-case](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0709-to-lower-case) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Queue
 |  |
 | ------- |
@@ -139,6 +141,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -150,6 +153,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0169-majority-element](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -173,4 +177,5 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | ------- |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
