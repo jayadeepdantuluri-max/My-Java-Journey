@@ -66,6 +66,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3731-find-missing-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3731-find-missing-elements) |
 ## Matrix
 |  |
 | ------- |
@@ -109,6 +110,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3731-find-missing-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -156,6 +158,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3731-find-missing-elements](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3731-find-missing-elements) |
 ## Sliding Window
 |  |
 | ------- |
