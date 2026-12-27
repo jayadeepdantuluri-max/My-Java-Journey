@@ -80,6 +80,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
+| [3894-traffic-signal-color](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -97,6 +98,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [2525-categorize-box-according-to-criteria](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2525-categorize-box-according-to-criteria) |
 | [2544-alternating-digit-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2652-sum-multiples) |
+| [3894-traffic-signal-color](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -134,6 +136,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0709-to-lower-case](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0709-to-lower-case) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3894-traffic-signal-color) |
 ## Queue
 |  |
 | ------- |
