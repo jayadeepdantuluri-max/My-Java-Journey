@@ -56,6 +56,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0219-contains-duplicate-ii) |
 | [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
+| [0605-can-place-flowers](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0605-can-place-flowers) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [0941-valid-mountain-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0941-valid-mountain-array) |
 | [1207-unique-number-of-occurrences](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1207-unique-number-of-occurrences) |
@@ -187,6 +188,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0605-can-place-flowers) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
