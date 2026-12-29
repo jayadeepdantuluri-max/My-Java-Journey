@@ -59,6 +59,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [0941-valid-mountain-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0941-valid-mountain-array) |
 | [1207-unique-number-of-occurrences](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1207-unique-number-of-occurrences) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1550-three-consecutive-odds](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1550-three-consecutive-odds) |
 | [1991-find-the-middle-index-in-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1991-find-the-middle-index-in-array) |
