@@ -1,17 +1,14 @@
 class Solution {
     public int[] replaceElements(int[] arr) {
-        int n = arr.length-1;
-        int [] res = new int[n+1];
-        for(int i=0;i<n;i++){
-            int max=arr[i+1];
-            for(int j=i+1;j<=n;j++){
-                if(arr[j]>max){
-                    max=arr[j];
-                }
+        int[] ans=new int[arr.length];
+        int n = arr.length;
+        int max=-1;
+        for(int i=n-1;i>=0;i--){
+            ans[i]=max;
+            if(arr[i]>max){
+                max=arr[i];
             }
-            res[i]=max;
         }
-        res[n]=-1;
-        return res;
+        return ans;
     }
 }
