@@ -56,6 +56,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0219-contains-duplicate-ii) |
 | [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0605-can-place-flowers](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0605-can-place-flowers) |
 | [0867-transpose-matrix](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0896-monotonic-array) |
@@ -112,6 +113,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [0242-valid-anagram](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/1207-unique-number-of-occurrences) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2351-first-letter-to-appear-twice](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2351-first-letter-to-appear-twice) |
