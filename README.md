@@ -188,6 +188,7 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0278-first-bad-version) |
 ## Greedy
 |  |
 | ------- |
@@ -195,4 +196,8 @@ Learning, practicing, making mistakes, and improving one problem at a time.
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jayadeepdantuluri-max/My-Java-Journey/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
